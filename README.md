@@ -113,8 +113,23 @@ me = Ashitosh()
 <img src="https://skillicons.dev/icons?i=pytorch,tensorflow,sklearn" />
 
 **Additional Technologies**
+### 🧠 AI / ML, Generative AI & Data Science
 
-`LangChain` `LangGraph` `FAISS` `RAG` `LLMs` `Computer Vision` `REST APIs` `NumPy` `Pandas` `Matplotlib`
+<div align="center">
+
+<img src="https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge&logo=langchain&logoColor=white"/>
+<img src="https://img.shields.io/badge/LangGraph-1C3C3C?style=for-the-badge&logo=langchain&logoColor=white"/>
+<img src="https://img.shields.io/badge/FAISS-005571?style=for-the-badge&logo=meta&logoColor=white"/>
+<img src="https://img.shields.io/badge/RAG-6A5ACD?style=for-the-badge&logo=databricks&logoColor=white"/>
+<img src="https://img.shields.io/badge/LLMs-412991?style=for-the-badge&logo=openai&logoColor=white"/>
+
+<img src="https://img.shields.io/badge/Computer_Vision-00A86B?style=for-the-badge&logo=opencv&logoColor=white"/>
+<img src="https://img.shields.io/badge/REST_APIs-009688?style=for-the-badge&logo=fastapi&logoColor=white"/>
+<img src="https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white"/>
+<img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white"/>
+<img src="https://img.shields.io/badge/Matplotlib-11557C?style=for-the-badge&logo=plotly&logoColor=white"/>
+
+</div>
 
 </div>
 
