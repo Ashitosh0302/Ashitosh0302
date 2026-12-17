@@ -1,121 +1,228 @@
-<!-- ============================================================
-     ASHITOSH — GITHUB PROFILE README
-     Replace ALL "yourusername" / "youremail@gmail.com" / "yourportfolio.com"
-     ============================================================ -->
+ <div align="center">
 
-<div align="center">
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:050816,50:0B2447,100:00BFFF&height=220&section=header&text=ASHITOSH%20SHIRSATH&fontSize=48&fontColor=FFFFFF&fontAlignY=38&desc=Software%20Developer%20%7C%20AI%2FML%20Engineer%20%7C%20Open%20Source%20Contributor&descSize=15&descAlignY=60&descColor=00FFC8" width="100%"/>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0a0a0a,50:1c1c1c,100:0a0a0a&height=200&section=header&text=Ashitosh&fontSize=80&fontColor=00BFFF&fontAlignY=38&desc=Code%20in%20silence.%20Deploy%20in%20power.&descSize=18&descAlignY=60&descColor=5BA4CF&animation=fadeIn" width="100%"/>
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=19&duration=3000&pause=1000&color=00D9FF&center=true&vCenter=true&width=750&lines=Building+Intelligent+%26+Scalable+Applications;Exploring+Generative+AI+%26+AI+Agents;Full+Stack+%26+Backend+Development;Open+Source+Contributor+%7C+GSSoC+%26+SSOC+2026;Turning+Ideas+Into+Real+World+Solutions" alt="Typing SVG"/>
 
 <br/>
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1200&color=00FFC8&center=true&vCenter=true&width=600&lines=Full-Stack+Developer+%F0%9F%8F%97%EF%B8%8F;AI+%2B+ML+Explorer+%F0%9F%A4%96;DSA+Warrior+%E2%9A%94%EF%B8%8F;Real-Time+Systems+Alchemist+%E2%9A%A1;Network+Whisperer+%F0%9F%8C%90" alt="Typing SVG" />
+[![GitHub](https://img.shields.io/badge/GitHub-Ashitosh0302-181717?style=for-the-badge&logo=github)](https://github.com/Ashitosh0302)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin)](YOUR_LINKEDIN_URL)
+[![Gmail](https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:YOUR_EMAIL)
 
-<br/><br/>
+<br/>
+
+<img src="https://komarev.com/ghpvc/?username=Ashitosh0302&label=PROFILE+VIEWS&color=00BFFF&style=for-the-badge" alt="Profile views"/>
 
 </div>
 
 ---
 
-## 🧙 About Me
+## 👨‍💻 About Me
 
-```ts
-const Ashitosh = {
-  role        : "Full-Stack Developer & AI Enthusiast",
-  location    : "India 🇮🇳",
-  currentFocus: ["Scalable Systems", "DSA Mastery", "AI Integration"],
-  superpower  : "Turning coffee into deployable code ☕ → 🚀",
-  philosophy  : "Silence builds focus. Deployment builds legacy.",
-  openTo      : ["Collaborations", "Open Source", "Hackathons"],
-  funFact     : "I debug in my dreams. Literally."
-};
+Hey there! I'm **Ashitosh Shirsath**, a Computer Science student at **IIIT Vadodara**, passionate about building impactful software solutions and exploring intelligent technologies.
+
+I enjoy working at the intersection of Software Engineering, Artificial Intelligence, and Generative AI.
+
+```python
+class Ashitosh:
+
+    def __init__(self):
+        self.name = "Ashitosh Shirsath"
+        self.role = "Software Developer | AI/ML Engineer"
+        self.education = "IIIT Vadodara"
+        self.location = "India 🇮🇳"
+
+        self.interests = [
+            "Software Development",
+            "Artificial Intelligence",
+            "Generative AI & AI Agents",
+            "Machine Learning & Deep Learning",
+            "Open Source Development",
+            "Data Structures & Algorithms"
+        ]
+
+        self.current_focus = [
+            "Building AI-powered applications",
+            "Exploring Multimodal RAG",
+            "Self-Supervised Learning",
+            "Scalable Backend Systems"
+        ]
+
+        self.open_to = [
+            "Software Engineering Internships",
+            "AI/ML Opportunities",
+            "Open Source Collaboration",
+            "Hackathons"
+        ]
+
+    def ambition(self):
+        return "Build technology that creates real-world impact."
+
+me = Ashitosh()
 ```
 
 ---
 
-## 🛠️ Tech Stack
+## 🏆 Achievements & Recognition
 
 <div align="center">
 
-### 💬 Languages
+<a href="YOUR_HACKVERSE_PROOF_URL">
+<img src="https://img.shields.io/badge/ALL%20INDIA%20HACKVERSE-TOP%2015-FFD700?style=for-the-badge&logo=hackthebox&logoColor=black" />
+</a>
 
-[![C](https://img.shields.io/badge/C-00599C?style=for-the-badge&logo=c&logoColor=white)](https://en.wikipedia.org/wiki/C_(programming_language))
-[![C++](https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white)](https://isocpp.org/)
-[![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=FFD700)](https://python.org)
-[![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)](https://developer.mozilla.org/en-US/docs/Web/JavaScript)
-[![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)](https://www.typescriptlang.org/)
+<a href="YOUR_GSSOC_PROFILE_URL">
+<img src="https://img.shields.io/badge/GSSoC-2026%20Contributor-FF69B4?style=for-the-badge&logo=github&logoColor=white" />
+</a>
 
-### 🌐 Frontend
+<a href="YOUR_SSOC_PROFILE_URL">
+<img src="https://img.shields.io/badge/SSOC-2026%20Contributor-00C853?style=for-the-badge&logo=github&logoColor=white" />
+</a>
 
-[![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)](https://developer.mozilla.org/en-US/docs/Web/HTML)
-[![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)](https://developer.mozilla.org/en-US/docs/Web/CSS)
-[![Next.js](https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white)](https://nextjs.org/)
-[![TailwindCSS](https://img.shields.io/badge/Tailwind-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white)](https://tailwindcss.com/)
+</div>
 
-### ⚙️ Backend & Real-Time
+- 🥇 **All India Hackverse Hackathon:** Secured a Top 15 position.
+- 🌍 **GirlScript Summer of Code (GSSoC) 2026:** Open Source Contributor.
+- 💻 **Social Summer of Code (SSOC) 2026:** Open Source Contributor.
+- ☁️ **AWS:** AI/ML Certification.
+- 🚀 Participated in technology initiatives, hackathons and collaborative development activities.
 
-[![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)](https://nodejs.org/)
-[![Express.js](https://img.shields.io/badge/Express.js-000000?style=for-the-badge&logo=express&logoColor=white)](https://expressjs.com/)
-[![Socket.IO](https://img.shields.io/badge/Socket.IO-010101?style=for-the-badge&logo=socketdotio&logoColor=white)](https://socket.io/)
+---
 
-### 🗄️ Databases
+## 🛠️ Technical Arsenal
 
-[![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)](https://www.postgresql.org/)
-[![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white)](https://www.mongodb.com/)
-[![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)](https://www.mysql.com/)
+<div align="center">
 
-### 🤖 Data & AI
+### Programming Languages
 
-[![NumPy](https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white)](https://numpy.org/)
-[![Pandas](https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white)](https://pandas.pydata.org/)
-[![Matplotlib](https://img.shields.io/badge/Matplotlib-11557C?style=for-the-badge&logo=python&logoColor=white)](https://matplotlib.org/)
-[![AI/ML](https://img.shields.io/badge/AI%2FML-412991?style=for-the-badge&logo=openai&logoColor=white)](https://openai.com/)
+<img src="https://skillicons.dev/icons?i=cpp,c,python,js,ts" />
 
-### 🧠 Core Powers
+### Frontend Development
 
-[![DSA](https://img.shields.io/badge/DSA-FF4500?style=for-the-badge&logo=leetcode&logoColor=white)](https://leetcode.com/yourusername)
-[![Networking](https://img.shields.io/badge/Networking-0078D4?style=for-the-badge&logo=cisco&logoColor=white)](https://en.wikipedia.org/wiki/Computer_network)
+<img src="https://skillicons.dev/icons?i=html,css,react,nextjs,tailwind" />
+
+### Backend Development
+
+<img src="https://skillicons.dev/icons?i=nodejs,express,fastapi" />
+
+### Databases & Tools
+
+<img src="https://skillicons.dev/icons?i=mongodb,mysql,postgres,git,github,docker,vscode" />
+
+### AI / ML & Generative AI
+
+<img src="https://skillicons.dev/icons?i=pytorch,tensorflow,sklearn" />
+
+**Additional Technologies**
+
+`LangChain` `LangGraph` `FAISS` `RAG` `LLMs` `Computer Vision` `REST APIs` `NumPy` `Pandas` `Matplotlib`
 
 </div>
 
 ---
 
-## 🔥 What Ignites My Code
+## 🚀 Featured Projects
 
-| ⚡ Passion | 💡 Why It Matters |
-|:---|:---|
-| 🚀 **Real-Time Systems** | Because users hate waiting. Milliseconds matter. |
-| 🧠 **DSA Mastery** | Every optimised line tells a story of craft |
-| 🤖 **AI Integration** | Teaching apps to *think*, not just *do* |
-| 🌍 **Networking** | Understanding how a packet travels the world |
-| 🎯 **Clean Architecture** | Code that future-me will actually thank |
+### 1. Encrypted Network Traffic Classification
+
+**Generative & Contrastive Self-Supervised Learning**
+
+- Implementing encrypted network traffic classification using CSSL and GSSL.
+- Exploring ResNet-based architectures and self-supervised representation learning.
+- Working with QUIC and encrypted network traffic datasets.
+- Evaluating models using accuracy, precision, recall and F1-score.
+
+`Python` `PyTorch` `Deep Learning` `ResNet-34` `Machine Learning`
+
+### 2. Wiki-LLaVA: Multimodal Hierarchical RAG
+
+- Developing a multimodal Retrieval-Augmented Generation system.
+- Exploring hierarchical retrieval for text and visual information.
+- Integrating LLMs, multimodal models and vector databases.
+
+`Python` `LangChain` `FastAPI` `React` `FAISS` `LLMs`
+
+### 3. Risk Analyzer
+
+- Developing an intelligent risk analysis application.
+- Working on backend development, data processing and AI-powered analysis.
+
+`Python` `AI/ML` `Backend Development` `APIs`
+
+### 4. Full-Stack & GenAI Applications
+
+- Building interactive web applications and backend services.
+- Exploring LLM integrations, intelligent workflows and AI-powered features.
+
+`JavaScript` `Node.js` `React` `MongoDB` `GenAI`
 
 ---
 
-## 💬 Dev Quote of the Day
+## 🌍 Open Source Journey
 
 <div align="center">
-  <img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=chartreuse-dark" />
+
+<img src="https://img.shields.io/badge/GSSoC-2026-FF69B4?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/SSOC-2026-00C853?style=for-the-badge"/>
+
+</div>
+
+I believe open source is one of the best ways to learn, collaborate and contribute to the developer community.
+
+- Contributing to open-source projects.
+- Collaborating with developers across different communities.
+- Improving code quality and development practices.
+- Learning through real-world issues, pull requests and code reviews.
+
+**Let's build something meaningful together!**
+
+---
+
+## 📊 GitHub Analytics
+
+<div align="center">
+
+<img width="49%" src="https://github-readme-stats.vercel.app/api?username=Ashitosh0302&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" />
+
+<img width="49%" src="https://github-readme-streak-stats.herokuapp.com/?user=Ashitosh0302&theme=tokyonight&hide_border=true" />
+
+<br/>
+
+<img width="65%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Ashitosh0302&layout=compact&theme=tokyonight&hide_border=true" />
+
+<br/>
+
+<img src="https://github-profile-trophy.vercel.app/?username=Ashitosh0302&theme=algolia&no-frame=true&no-bg=true&margin-w=8" width="100%"/>
+
 </div>
 
 ---
 
+## 🐍 Contribution Graph
+
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:24243E,50:302B63,100:0F0C29&height=120&section=footer" width="100%"/>
-
-```
-  ✦  Code in silence. Deploy in power.  ✦
-              — Ashitosh
-```
+<img src="https://raw.githubusercontent.com/Ashitosh0302/Ashitosh0302/output/github-contribution-grid-snake-dark.svg" width="100%" alt="Contribution Snake"/>
 
 </div>
 
-<!-- ============================================================
-  SETUP CHECKLIST — replace before pushing:
-  □ "yourusername"        → your GitHub username  (×12 places)
-  □ "youremail@gmail.com" → your real email
-  □ "yourportfolio.com"   → your portfolio URL
-  □ Update project repo links (chatapp / datadash / dsa-tracker)
-  □ Add your real LinkedIn / Twitter handles
-  ============================================================ -->
+---
+
+## 🤝 Let's Connect
+
+I'm always interested in connecting with developers, collaborating on exciting projects, exploring AI innovations and contributing to open source.
+
+<div align="center">
+
+[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github)](https://github.com/Ashitosh0302)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin)](YOUR_LINKEDIN_URL)
+[![Email](https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail)](mailto:YOUR_EMAIL)
+
+<br/>
+
+### 💡 "Code. Collaborate. Innovate. Repeat."
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:050816,50:0B2447,100:00BFFF&height=120&section=footer" width="100%"/>
+
+</div>
