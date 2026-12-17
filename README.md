@@ -113,7 +113,6 @@ me = Ashitosh()
 <img src="https://skillicons.dev/icons?i=pytorch,tensorflow,sklearn" />
 
 **Additional Technologies**
-### 🧠 AI / ML, Generative AI & Data Science
 
 <div align="center">
 
