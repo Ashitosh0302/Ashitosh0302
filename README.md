@@ -122,43 +122,6 @@ me = Ashitosh()
 
 ---
 
-## 🚀 Featured Projects
-
-### 1. Encrypted Network Traffic Classification
-
-**Generative & Contrastive Self-Supervised Learning**
-
-- Implementing encrypted network traffic classification using CSSL and GSSL.
-- Exploring ResNet-based architectures and self-supervised representation learning.
-- Working with QUIC and encrypted network traffic datasets.
-- Evaluating models using accuracy, precision, recall and F1-score.
-
-`Python` `PyTorch` `Deep Learning` `ResNet-34` `Machine Learning`
-
-### 2. Wiki-LLaVA: Multimodal Hierarchical RAG
-
-- Developing a multimodal Retrieval-Augmented Generation system.
-- Exploring hierarchical retrieval for text and visual information.
-- Integrating LLMs, multimodal models and vector databases.
-
-`Python` `LangChain` `FastAPI` `React` `FAISS` `LLMs`
-
-### 3. Risk Analyzer
-
-- Developing an intelligent risk analysis application.
-- Working on backend development, data processing and AI-powered analysis.
-
-`Python` `AI/ML` `Backend Development` `APIs`
-
-### 4. Full-Stack & GenAI Applications
-
-- Building interactive web applications and backend services.
-- Exploring LLM integrations, intelligent workflows and AI-powered features.
-
-`JavaScript` `Node.js` `React` `MongoDB` `GenAI`
-
----
-
 ## 🌍 Open Source Journey
 
 <div align="center">
@@ -199,16 +162,6 @@ I believe open source is one of the best ways to learn, collaborate and contribu
 
 ---
 
-## 🐍 Contribution Graph
-
-<div align="center">
-
-<img src="https://raw.githubusercontent.com/Ashitosh0302/Ashitosh0302/output/github-contribution-grid-snake-dark.svg" width="100%" alt="Contribution Snake"/>
-
-</div>
-
----
-
 ## 🤝 Let's Connect
 
 I'm always interested in connecting with developers, collaborating on exciting projects, exploring AI innovations and contributing to open source.
@@ -216,12 +169,12 @@ I'm always interested in connecting with developers, collaborating on exciting p
 <div align="center">
 
 [![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github)](https://github.com/Ashitosh0302)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin)](YOUR_LINKEDIN_URL)
-[![Email](https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail)](mailto:YOUR_EMAIL)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin)](https://www.linkedin.com/in/ashitosh-shirsath-65484532b/)
+[![Email](https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail)](ashitoshshirsath9a62@gmail.com)
 
 <br/>
 
-### 💡 "Code. Collaborate. Innovate. Repeat."
+### 💡 "Code in Silence , Deploy in Power."
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:050816,50:0B2447,100:00BFFF&height=120&section=footer" width="100%"/>
 
