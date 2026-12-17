@@ -7,8 +7,8 @@
 <br/>
 
 [![GitHub](https://img.shields.io/badge/GitHub-Ashitosh0302-181717?style=for-the-badge&logo=github)](https://github.com/Ashitosh0302)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin)](YOUR_LINKEDIN_URL)
-[![Gmail](https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:YOUR_EMAIL)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin)](https://www.linkedin.com/in/ashitosh-shirsath-65484532b)
+[![Gmail](https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](ashitoshshirsatha62@gmail.com)
 
 <br/>
 
@@ -161,16 +161,6 @@ I believe open source is one of the best ways to learn, collaborate and contribu
 </div>
 
 ---
-
-## 🤝 Let's Connect
-
-I'm always interested in connecting with developers, collaborating on exciting projects, exploring AI innovations and contributing to open source.
-
-<div align="center">
-
-[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github)](https://github.com/Ashitosh0302)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin)](https://www.linkedin.com/in/ashitosh-shirsath-65484532b/)
-[![Email](https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail)](ashitoshshirsath9a62@gmail.com)
 
 <br/>
 
