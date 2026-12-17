@@ -154,26 +154,6 @@ I believe open source is one of the best ways to learn, collaborate and contribu
 
 ---
 
-## 📊 GitHub Analytics
-
-<div align="center">
-
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=Ashitosh0302&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" />
-
-<img width="49%" src="https://github-readme-streak-stats.herokuapp.com/?user=Ashitosh0302&theme=tokyonight&hide_border=true" />
-
-<br/>
-
-<img width="65%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Ashitosh0302&layout=compact&theme=tokyonight&hide_border=true" />
-
-<br/>
-
-<img src="https://github-profile-trophy.vercel.app/?username=Ashitosh0302&theme=algolia&no-frame=true&no-bg=true&margin-w=8" width="100%"/>
-
-</div>
-
----
-
 <br/>
 
 ### 💡 "Code in Silence , Deploy in Power."
